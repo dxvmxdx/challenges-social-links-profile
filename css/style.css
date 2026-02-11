@@ -104,3 +104,14 @@ footer {
 footer a {
   color: var(--color-white);
 }
+
+@media screen and (max-width: 375px) {
+  body {
+    padding: 24px;
+    font-size: 12px;
+  }
+
+  main {
+    width: 100%;
+  }
+}
