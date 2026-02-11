@@ -1,1 +1,23 @@
 @import url(./reset.css);
+@font-face {
+  font-family: 'inter';
+  src: url(../assets/fonts/Inter-VariableFont_slnt\,wght.ttf);
+}
+
+/* Global */
+:root {
+  /* Colors */
+  --color-white: #ffffff;
+  --color-green: #c5f82a;
+  --color-grey-700: #333333;
+  --color-grey-800: #1f1f1f;
+  --color-grey-900: #141414;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: inter, sans-serif;
+}
